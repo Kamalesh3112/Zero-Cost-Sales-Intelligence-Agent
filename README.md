@@ -74,5 +74,52 @@ Specific next steps with owner assignments:
 
 ---
 
-## 🏗️ Architecture
+
+**Total Ongoing Cost: ₹0**
+
+---
+
+## 🚀 Quick Start (3 Minutes)
+
+### **Option 1: Google Colab (Easiest - No Setup Required)**
+
+1. **Open the Demo:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]([YOUR_COLAB_LINK_HERE](https://colab.research.google.com/drive/1YsFPNn-wAHcbuhQVYSFSmA4ykrKZYzRj?usp=sharing))
+
+2. **Run All Cells:** `Runtime → Run all`
+
+3. **View Results:** Scroll to bottom for complete analysis of 10 sample leads
+
+**That's it!** The demo runs with mock data—no API keys required.
+
+---
+
+### **Option 2: Local Installation**
+
+#### Prerequisites
+- Python 3.10+
+- pip
+
+#### Installation
+
+## 🚀 Quick Start (3 Minutes)
+
+### **Option 1: Google Colab (Easiest - No Setup Required)**
+
+1. **Open the Demo:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](YOUR_COLAB_LINK_HERE)
+
+2. **Run All Cells:** `Runtime → Run all`
+
+3. **View Results:** Scroll to bottom for complete analysis of 10 sample leads
+
+**That's it!** The demo runs with mock data—no API keys required.
+
+---
+
+### **Option 2: Local Installation**
+
+#### Prerequisites
+- Python 3.10+
+- pip
+
+ - **Run:** !pip install -q fastapi uvicorn pyngrok httpx python-dotenv pydantic
 
