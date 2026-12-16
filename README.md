@@ -1,7 +1,7 @@
 # Zoho-Zero-Cost-Sales-Intelligence-Agent
 ZohoAgent AI is the first sales intelligence system that is truly at no cost built on the Zoho CRM ecosystem for Indian SMEs. Most sales intelligence systems "intelligently" utilize expensive LLM APIs (GPT-4, Claude) that cost ₹50,000-5,00,000/month. This prototype shows that at least 85% sales intelligence is possible using just simple rule.
 
-# 🚀 ZohoAgent AI - Zero-Cost Sales Intelligence
+# ZohoAgent AI - Zero-Cost Sales Intelligence
 
 **Enterprise-Grade Sales Intelligence for Indian SMEs—Without the Enterprise Price Tag**
 
@@ -12,16 +12,16 @@ ZohoAgent AI is the first sales intelligence system that is truly at no cost bui
 
 ---
 
-## 📋 What Problem Does This Solve?
+## What Problem Does This Solve?
 
 **The Challenge:**
 
 Indian SMEs (50-500 employees) using Zoho CRM face an impossible choice:
 
-- 💸 **Big Consulting Firms** (Accenture/Deloitte): ₹50L-₹4Cr per project, 6-12 months implementation
-- 🛠️ **Build In-House**: ₹20-40L/year per AI engineer, 12-24 months to production
-- 📊 **Sales Automation SaaS**: ₹2,000-10,000/month with expensive LLM API costs
-- ⏸️ **Status Quo**: Manual processes losing 30-40% sales productivity
+- **Big Consulting Firms** (Accenture/Deloitte): ₹50L-₹4Cr per project, 6-12 months implementation
+- **Build In-House**: ₹20-40L/year per AI engineer, 12-24 months to production
+- **Sales Automation SaaS**: ₹2,000-10,000/month with expensive LLM API costs
+- **Status Quo**: Manual processes losing 30-40% sales productivity
 
 **The Solution:**
 
@@ -29,9 +29,9 @@ ZohoAgent AI delivers **80-85% of sales intelligence functionality at 2% of the 
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-### 🎯 **Lead Scoring (0-100)**
+### **Lead Scoring (0-100)**
 Analyzes leads across 7+ dimensions:
 - Lead source quality (Referral=50pts, Website=40pts, Cold Call=20pts)
 - Industry fit (SaaS/Finance=15pts, Tech=10pts)
@@ -39,27 +39,27 @@ Analyzes leads across 7+ dimensions:
 - Data completeness (Email + Phone + Company)
 - Revenue potential, engagement signals
 
-### ⚠️ **Risk Assessment**
+### **Risk Assessment**
 Automatically flags:
 - Stale leads (>90 days no activity)
 - Missing critical contact information
 - Low engagement scores (<40)
 
-### 💡 **Actionable Insights**
+### **Actionable Insights**
 Generates human-readable observations:
-- "🔥 Excellent lead quality (score: 85/100)"
-- "💎 High-value source: Referral"
-- "🎯 Perfect fit: 120 employees (SME sweet spot)"
+- "Excellent lead quality (score: 85/100)"
+- "High-value source: Referral"
+- "Perfect fit: 120 employees (SME sweet spot)"
 
-### ✅ **Recommended Actions**
+### **Recommended Actions**
 Specific next steps with owner assignments:
-- "🎯 PRIORITY: Immediate outreach - high conversion probability"
-- "📅 Schedule follow-up call within 48 hours"
-- "📧 Add to nurture campaign"
+- "PRIORITY: Immediate outreach - high conversion probability"
+- "Schedule follow-up call within 48 hours"
+- "Add to nurture campaign"
 
 ---
 
-## 💰 Cost Comparison
+## Cost Comparison
 
 **Monthly Cost (10,000 lead analyses):**
 
@@ -70,7 +70,7 @@ Specific next steps with owner assignments:
 | GPT-4 API | ₹50,000-80,000 |
 | Clearbit Enrichment | ₹4,15,000 |
 
-**🎯 Result: 28-100x cost advantage**
+**Result: 28-100x cost advantage**
 
 ---
 
@@ -79,7 +79,7 @@ Specific next steps with owner assignments:
 
 ---
 
-## 🚀 Quick Start (3 Minutes)
+## Quick Start (3 Minutes)
 
 ### **Option 1: Google Colab (Easiest - No Setup Required)**
 
@@ -101,7 +101,7 @@ Specific next steps with owner assignments:
 
 #### Installation
 
-## 🚀 Quick Start (3 Minutes)
+## Quick Start (3 Minutes)
 
 ### **Option 1: Google Colab (Easiest - No Setup Required)**
 
