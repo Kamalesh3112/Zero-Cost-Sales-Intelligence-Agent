@@ -12,6 +12,25 @@ ZohoAgent AI is the first sales intelligence system that is truly at no cost bui
 
 ---
 
+## Tech Stack
+
+| Area | Technology |
+|------|------------|
+| **Runtime** | Python 3.10+ |
+| **Development Environment** | Google Colab / Jupyter Notebook |
+| **API Framework** | FastAPI |
+| **ASGI Server** | Uvicorn |
+| **Data Models** | Pydantic |
+| **Database** | SQLite |
+| **HTTP Client** | Requests |
+| **CRM Integration** | Zoho CRM REST API connector with OAuth configuration support |
+| **Sales Intelligence** | Custom rule-based lead scoring and risk-assessment engine |
+| **Demo Data** | Representative mock SME leads (no external API keys required) |
+
+The prototype runs as a FastAPI service inside the notebook. It exposes health, lead-fetching, analysis, and cost-report endpoints, stores analysis history in SQLite, and uses a demo Zoho CRM connector backed by mock lead data. The Zoho OAuth fields are placeholders in demo mode and can be replaced for a live CRM integration.
+
+---
+
 ## What Problem Does This Solve?
 
 **The Challenge:**
